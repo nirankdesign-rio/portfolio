@@ -14,11 +14,11 @@ Node.js 24 is used by the deployment workflow. No npm dependencies are required.
 
 ## Publishing
 
-In repository Settings → Pages, select **GitHub Actions** and set the custom domain to **niran.work** before the first production deployment. The workflow runs on pushes to `main` and can be run manually.
+Source, assets and the GitHub Actions workflow are committed. Pages is currently blocked because the repository is private on the current GitHub plan. Deployment and GoDaddy DNS configuration remain pending.
+
+In Settings → Pages, select **GitHub Actions** and set the custom domain to **niran.work**. The workflow runs on pushes to `main` and can be run manually.
 
 GoDaddy apex A records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`. The `www` CNAME must point to `nirankdesign-rio.github.io`. Preserve unrelated email and verification records. Enable HTTPS after the domain certificate is issued.
-
-Deployment and DNS are pending account access. No successful GitHub push or Pages deployment has been confirmed yet.
 
 ## Editing
 
