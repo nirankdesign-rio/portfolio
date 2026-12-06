@@ -1,0 +1,117 @@
+{
+  "name": "Niran K",
+  "displayName": "Multidisciplinary designer",
+  "location": "Chennai",
+  "intro": "From brand to digital to space, I design visuals for the future of tech, lifestyle and experience.",
+  "about": [
+    "I’m an IT engineering graduate with an eye for detail—in digital interfaces, everyday objects and furniture.",
+    "I started in graphic design and now work as a Lead Designer. My practice spans brand identities, websites and digital experiences. Away from the screen, I explore nature photography and video editing."
+  ],
+  "email": "nirank.design@gmail.com",
+  "socials": {
+    "LinkedIn": "https://www.linkedin.com/in/niranjan1569/",
+    "X": "https://x.com/niran_design",
+    "Behance": "https://www.behance.net/nirank1"
+  },
+  "referenceImages": false,
+  "projects": [
+    {
+      "slug": "wildflower",
+      "title": "Wildflower",
+      "image": "work-wildflower-1.webp",
+      "url": "https://www.behance.net/gallery/204537333/Brand-Identity-Wildflower",
+      "disciplines": "Brand identity",
+      "wide": false,
+      "headline": "A name with room to grow.",
+      "summary": "A visual identity for a clothing brand, from the wordmark to packaging and retail applications.",
+      "scope": "Brand identity",
+      "context": "Wildflower",
+      "overview": "Wildflower is a brand identity project built around contrast. The wordmark pairs a bold, grounded opening with a more fluid, expressive finish, allowing strength and softness to sit within one name.",
+      "sections": [
+        [
+          "The identity",
+          "The lettering is the central visual element. The change in rhythm within the name gives it a recognisable silhouette, while a small green detail offers a point of colour without competing with the wordmark."
+        ],
+        [
+          "The visual world",
+          "Muted blue-grey tones and editorial fashion imagery create a quiet backdrop for the identity. The oversized outline lettering adds scale and texture, showing how the name can become part of a composition as well as a signature."
+        ],
+        [
+          "Across the presentation",
+          "The published project explores the identity through its visual applications. The Behance presentation provides the complete view of the work; this page introduces the key visual relationships and the cover composition."
+        ]
+      ]
+    },
+    {
+      "slug": "kunstruct",
+      "title": "Kunstruct",
+      "image": "work-kunstruct.webp",
+      "url": "https://www.behance.net/gallery/241965249/Kunstruct-Website-Design",
+      "disciplines": "Web design",
+      "wide": false,
+      "headline": "An industrial story, clearly told.",
+      "summary": "A website design that gives an end-to-end product journey a precise, material-led visual presence.",
+      "scope": "Website design",
+      "context": "Kunstruct",
+      "overview": "Kunstruct presents a product journey from end to end. The website design brings the physical world of manufacturing into a digital setting, using machinery imagery, a restrained palette and direct typographic statements.",
+      "sections": [
+        [
+          "A visual starting point",
+          "The cover places the interface against rough stone and a dark, technical setting. That contrast establishes the tone immediately: a digital product connected to real materials and the processes used to shape them."
+        ],
+        [
+          "Hierarchy and atmosphere",
+          "The large headline carries the main idea before supporting content asks for attention. Muted industrial imagery provides context, while a small warm accent creates a clear point of focus. The composition balances the scale of the message with the detail of the machinery."
+        ],
+        [
+          "The work",
+          "This project is presented as a website design exploration. The full published presentation is available on Behance, including the visual material behind the cover."
+        ]
+      ]
+    },
+    {
+      "slug": "spatial",
+      "title": "Spatial",
+      "image": "work-spatial.webp",
+      "url": "https://www.behance.net/gallery/241967731/Spatial-Landing-Page",
+      "disciplines": "Web design · Interaction",
+      "wide": false,
+      "headline": "A different dimension to the landing page.",
+      "summary": "A scene-led landing page for Cleverstory’s Spatial Experiences, turning the first impression into an invitation to explore.",
+      "scope": "Landing page · Visual design",
+      "context": "Cleverstory / Spatial Experiences",
+      "overview": "Spatial introduces Cleverstory’s Spatial Experiences through an imagined world. Instead of opening with a conventional interface screenshot, the landing page brings together a boat, an astronaut and an open horizon to make the experience feel exploratory.",
+      "sections": [
+        [
+          "A scene before a screen",
+          "The central image makes the premise tangible: a familiar format can take you somewhere unexpected. The boat and astronaut create a contrast between the everyday and the unfamiliar, while the water and sky give the composition depth."
+        ],
+        [
+          "Typography within the world",
+          "The title sits inside the scene rather than apart from it. The lighter sky behind the heading creates contrast, and the central composition keeps the headline and the boat in one visual path. The result is an opening that reads as an experience, not just a page of information."
+        ],
+        [
+          "The presentation",
+          "This portfolio entry focuses on the landing page’s visual direction. The published Behance project links to the original presentation for a closer look at the experience."
+        ]
+      ]
+    }
+  ],
+  "heroImages": [
+    {
+      "image": "work-wildflower-1.webp",
+      "title": "Wildflower",
+      "url": "https://www.behance.net/gallery/204537333/Brand-Identity-Wildflower"
+    },
+    {
+      "image": "work-kunstruct.webp",
+      "title": "Kunstruct",
+      "url": "https://www.behance.net/gallery/241965249/Kunstruct-Website-Design"
+    },
+    {
+      "image": "work-spatial.webp",
+      "title": "Spatial",
+      "url": "https://www.behance.net/gallery/241967731/Spatial-Landing-Page"
+    }
+  ]
+}
