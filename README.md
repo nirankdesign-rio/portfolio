@@ -1,12 +1,10 @@
 # Niran — Portfolio
 
-Personal portfolio for **niran.work**.
-
-Repository: https://github.com/nirankdesign-rio/portfolio
+Live portfolio: https://niran.work/
 
 ## Development
 
-Node.js 24 is used by the deployment workflow. No npm dependencies are required.
+Requires Node.js 24. No npm dependencies are needed.
 
 - `npm run dev`: build and serve at http://127.0.0.1:8897/
 - `npm run check`: validate JavaScript syntax
@@ -14,11 +12,9 @@ Node.js 24 is used by the deployment workflow. No npm dependencies are required.
 
 ## Publishing
 
-Source, assets and the GitHub Actions workflow are committed. Pages is currently blocked because the repository is private on the current GitHub plan. Deployment and GoDaddy DNS configuration remain pending.
+Hosted on GitHub Pages from this public repository. Pushes to `main` run `.github/workflows/pages.yml` to check, build and deploy the site. Custom domain: `niran.work`. HTTPS is enforced.
 
-In Settings → Pages, select **GitHub Actions** and set the custom domain to **niran.work**. The workflow runs on pushes to `main` and can be run manually.
-
-GoDaddy apex A records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`. The `www` CNAME must point to `nirankdesign-rio.github.io`. Preserve unrelated email and verification records. Enable HTTPS after the domain certificate is issued.
+GoDaddy apex A records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`. The `www` CNAME points to `nirankdesign-rio.github.io`. Preserve unrelated email and verification records.
 
 ## Editing
 
